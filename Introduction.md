@@ -3,4 +3,9 @@ objectives can be viewed on the Project Requirements page of this project.
 
 ### Project inception. 
 
-In an attempt to come up with a project idea. I had some brief discussions with past third students and lectures seeking some suggestions as to what was deemed a good project.   
+In an attempt to come up with a project idea. I had some brief discussions with past third students and lectures seeking some suggestions as to what was deemed a good project. The feedback I got was varied but one underlying tone was that the project needed to interact with a database and have the ability to Create, Read, Update and Delete data from the database
+(CRUD capabilities).
+
+DATA CENTRIC RAD, was one of the modules we covered in semester 5, a module which I found to be extremely challenging.
+  
+      
