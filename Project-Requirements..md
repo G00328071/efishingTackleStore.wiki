@@ -75,7 +75,7 @@ Installation Guide details any supporting packages that must be installed. For e
 
 The Installation Guide is a step-by-step guide through the successful installation and initial configuration of the system being installed.
 
-###3.3	User Guide
+### 3.3	User Guide
 
 The User Guide is the documentation that users will turn to in the event that they are not familiar with some part of the system. This document is easy to follow and incorporates screen shots where appropriate for the user. It can be in HTML, Word or an online help format.
 
