@@ -7,7 +7,7 @@ In an attempt to come up with a project idea, I had some brief discussions with 
 (CRUD capabilities).
 
 DATA CENTRIC RAD was one of the modules we covered in semester 5, a module which I found to be extremely challenging.
-In semester 6, the module SERVER SIDE RAD was to cover the java based Spring MVC Framework, and in order get a heads up I followed an on line tutorial, This course explained Spring MVC and its interactions with Bootstrap as a front end technology with hibernate as the mapping Tool to and from the database.
+In semester 6, the module SERVER SIDE RAD was to cover the java based Spring MVC Framework, in order get a heads up I followed an on line tutorial, This course explained Spring MVC and its interactions with Bootstrap as a front end technology with hibernate as the mapping Tool to and from the database.
 Combining both the knowledge from the online course and the course module lead to the bases of my project.
 
   
