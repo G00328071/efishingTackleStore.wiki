@@ -15,6 +15,10 @@ Spring MVC is the web component of Spring’s framework. It provides a rich func
 
 ## Bootstrap
 ![](https://github.com/G00328071/efishingTackleStore/blob/master/ImagesWiki/advantages-of-using-bootstrap.jpg)
+Bootstrap is a free and open-source front-end web framework for designing websites and web applications. It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. Unlike many web frameworks, it concerns itself with front-end development only.
+Bootstrap is the second most-starred project on GitHub, with more than 107,000 stars and 48,000 forks.
 
 ## Hibernate
 ![](https://github.com/G00328071/efishingTackleStore/blob/master/ImagesWiki/hibernate.jpg)
+The mapping of Java classes to database tables is implemented by the configuration of an XML file or by using Java Annotations. When using an XML file, Hibernate can generate skeleton source code for the persistence classes. This is auxiliary when annotations are used. Hibernate can use the XML file or the Java annotations to maintain the database schema.
+There are provided facilities to arrange one-to-many and many-to-many relationships between classes. In addition to managing associations between objects, Hibernate can also manage reflexive associations wherein an object has a one-to-many relationship with other instances of the class type.
