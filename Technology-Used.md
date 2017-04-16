@@ -22,3 +22,5 @@ Bootstrap is the second most-starred project on GitHub, with more than 107,000 s
 ![](https://github.com/G00328071/efishingTackleStore/blob/master/ImagesWiki/hibernate.jpg)
 The mapping of Java classes to database tables is implemented by the configuration of an XML file or by using Java Annotations. When using an XML file, Hibernate can generate skeleton source code for the persistence classes. This is auxiliary when annotations are used. Hibernate can use the XML file or the Java annotations to maintain the database schema.
 There are provided facilities to arrange one-to-many and many-to-many relationships between classes. In addition to managing associations between objects, Hibernate can also manage reflexive associations wherein an object has a one-to-many relationship with other instances of the class type.
+
+Hibernate supports many database types, which can be switched be changing driver types and dependencies in both the context-application file and the pom file of the project.
