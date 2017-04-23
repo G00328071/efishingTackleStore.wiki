@@ -4,7 +4,7 @@
 IntelliJ IDEA  is a Java integrated development environment (IDE) for developing computer software. It is developed by JetBrains (formerly known as IntelliJ), and is available as an Apache 2 Licensed community edition, and in a proprietary commercial edition can be used for commercial development.
 
 As IDEs go Intellij out performs Eclipse for functionality, and is favoured by the professional developers in Java.     
-The biggest disadvantage is the licence fee, although a community  version is available with lesser features . A student can register and receive one years licence for free.
+The biggest disadvantage is the licence fee, although a community  version is available with lesser features . A student can register and receive one years licence for free,
 where as Eclipse is open source making it more popular.
 
 
